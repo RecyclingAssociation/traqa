@@ -9,6 +9,7 @@ AROF,Atlantic Ro-Ro Carriers Inc
 NSAU,Bahri / National Shipping Company of Saudi Arabia
 BCLU,Bermuda Container Line
 CEGL,"Central Gulf Lines, Inc"
+CLVW, CLDN,
 CNIU,Compagnia Chilena de Navigacion Interoceanica SA
 CPJQ,Chinese-Polish Joint Stock Shipping Company
 CMDU,CMA-CGM
@@ -33,7 +34,7 @@ GSLU,Gold Star Line Ltd.
 UBCU,Great White Fleet
 GESC,Great Eastern Shipping Inc.
 SUDU,Hamburg Sud
-HLCU,Hapag Lloyd Container Line/A>
+HLCU,Hapag Lloyd Container Line
 HDMU,"Hyundai Merchant Marine Co., Ltd."
 HUAU,Hoegh Autoliners
 HRZU,Horizon Lines
@@ -85,5 +86,6 @@ WWSU,Westwood Shipping Lines
 22AA,Wan Hai Lines
 WDLS,World Logistics Service (USA) Inc
 WLWH,Wallenius Wilhelmsen Logistics
+YMJA,Yang Ming Joint Service Agreement
 YMLU,Yang Ming Line
 ZIMU,ZIM Integrated Shipping Services Ltd
