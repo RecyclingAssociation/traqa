@@ -234,14 +234,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response403"
-                                },
-                                "examples": {
-                                    "multiplePermissions": {
-                                        "value": {
-                                            "message": "Missing organizationId Query String"
-                                        },
-                                        "summary": "Error message when requestor has multiple permissions but has not specified which one they are acting on behalf of."
-                                    }
                                 }
                             }
                         }
@@ -309,17 +301,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response400"
-                                },
-                                "examples": {
-                                    "missingProperty": {
-                                        "value": {
-                                            "errorType": "BAD_REQUEST_BODY",
-                                            "ErrorMessage": "[object has missing required properties ([\"loadingSite\"])]",
-                                            "requestId": "886f4d53-f256-43c6-85da-944a3d1cde71",
-                                            "requestTime": "29/Sep/2023:08:42:49 +0000"
-                                        },
-                                        "summary": "Error message when requestor has attempted to post loadplan details without specifying the relevant loading site's identifier."
-                                    }
                                 }
                             }
                         }
@@ -330,26 +311,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response403"
-                                },
-                                "examples": {
-                                    "alreadyCompleted": {
-                                        "value": {
-                                            "errorType": "BadRequest",
-                                            "errorMessage": "Load Has Already Been Completed",
-                                            "requestId": "886f4d53-f256-43c6-85da-944a3d1cde71",
-                                            "requestTime": "29/Sep/2023:08:42:49 +0000"
-                                        },
-                                        "summary": "Error message when requestor has attempted to post loadplan details for a load which has already been 'completed' (loaded)."
-                                    },
-                                    "lackOfPermission": {
-                                        "value": {
-                                            "errorType": "Forbidden",
-                                            "errorMessage": "",
-                                            "requestId": "886f4d53-f256-43c6-85da-944a3d1cde71",
-                                            "requestTime": "29/Sep/2023:08:42:49 +0000"
-                                        },
-                                        "summary": "Error message when requestor has attempted to post loadplan details and specified a shipper which they do not have the permissions to act on behalf of."
-                                    }
                                 }
                             }
                         }
@@ -452,14 +413,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response403"
-                                },
-                                "examples": {
-                                    "multiplePermissions": {
-                                        "value": {
-                                            "message": "Missing organizationId Query String"
-                                        },
-                                        "summary": "Error message when requestor has multiple permissions but has not specified which one they are acting on behalf of."
-                                    }
                                 }
                             }
                         }
@@ -562,14 +515,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response403"
-                                },
-                                "examples": {
-                                    "multiplePermissions": {
-                                        "value": {
-                                            "message": "Missing organizationId Query String"
-                                        },
-                                        "summary": "Error message when requestor has multiple permissions but has not specified which one they are acting on behalf of."
-                                    }
                                 }
                             }
                         }
@@ -675,14 +620,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response403"
-                                },
-                                "examples": {
-                                    "multiplePermissions": {
-                                        "value": {
-                                            "message": "Missing organizationId Query String"
-                                        },
-                                        "summary": "Error message when requestor has multiple permissions but has not specified which one they are acting on behalf of."
-                                    }
                                 }
                             }
                         }
@@ -752,17 +689,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response400"
-                                },
-                                "examples": {
-                                    "missingProperty": {
-                                        "value": {
-                                            "errorType": "BAD_REQUEST_BODY",
-                                            "ErrorMessage": "[object has missing required properties ([\"loadingSite\"])]",
-                                            "requestId": "886f4d53-f256-43c6-85da-944a3d1cde71",
-                                            "requestTime": "29/Sep/2023:08:42:49 +0000"
-                                        },
-                                        "summary": "Error message when requestor has attempted to post weighing record details without specifying the relevant loading site's identifier."
-                                    }
                                 }
                             }
                         }
@@ -773,26 +699,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response403"
-                                },
-                                "examples": {
-                                    "alreadyCompleted": {
-                                        "value": {
-                                            "errorType": "BadRequest",
-                                            "errorMessage": "Load Has Already Been Completed",
-                                            "requestId": "886f4d53-f256-43c6-85da-944a3d1cde71",
-                                            "requestTime": "29/Sep/2023:08:42:49 +0000"
-                                        },
-                                        "summary": "Error message when requestor has attempted to post weighing record details for a load which has already been 'completed' (loaded)."
-                                    },
-                                    "lackOfPermission": {
-                                        "value": {
-                                            "errorType": "Forbidden",
-                                            "errorMessage": "",
-                                            "requestId": "886f4d53-f256-43c6-85da-944a3d1cde71",
-                                            "requestTime": "29/Sep/2023:08:42:49 +0000"
-                                        },
-                                        "summary": "Error message when requestor has attempted to post weighing record details and specified a loading site which they do not have the permissions to act on behalf of."
-                                    }
                                 }
                             }
                         }
@@ -850,14 +756,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/DocumentRetrieved"
-                                },
-                                "examples": {
-                                    "retrievedPreAnnexVII": {
-                                        "value": {
-                                            "document": "https://dev-traqa-application-preannexviioutputbucket-..."
-                                        },
-                                        "summary": "Successfully retrieved the pre-Annex VII for a loadplan."
-                                    }
                                 }
                             }
                         }
@@ -868,20 +766,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response400"
-                                },
-                                "examples": {
-                                    "multiplePermissions": {
-                                        "value": {
-                                            "message": "Missing organizationId query parameter"
-                                        },
-                                        "summary": "Error message when requestor has attempted to retrieve a pre-Annex VII document but has multiple permissions, making the specified loading reference ambiguous as to which organisation it belongs to."
-                                    },
-                                    "invalidLoadref": {
-                                        "value": {
-                                            "message": "Invalid Loading Reference Provided"
-                                        },
-                                        "summary": "Error message when requestor has attempted to retrieve a pre-Annex VII document but has specified a loading reference which is not on record for the given organisation."
-                                    }
                                 }
                             }
                         }
@@ -892,14 +776,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response403"
-                                },
-                                "examples": {
-                                    "multiplePermissions": {
-                                        "value": {
-                                            "message": "Missing organizationId Query String"
-                                        },
-                                        "summary": "Error message when requestor has multiple permissions but has not specified which one they are acting on behalf of."
-                                    }
                                 }
                             }
                         }
@@ -957,14 +833,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/DocumentRetrieved"
-                                },
-                                "examples": {
-                                    "retrievedAnnexVII": {
-                                        "value": {
-                                            "document": "https://dev-traqa-application-annexviioutputbucket-..."
-                                        },
-                                        "summary": "Successfully retrieved the Annex VII for a loadplan."
-                                    }
                                 }
                             }
                         }
@@ -975,20 +843,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response400"
-                                },
-                                "examples": {
-                                    "multiplePermissions": {
-                                        "value": {
-                                            "message": "Missing organizationId query parameter"
-                                        },
-                                        "summary": "Error message when requestor has attempted to retrieve a Annex VII document but has multiple permissions, making the specified loading reference ambiguous as to which organisation it belongs to."
-                                    },
-                                    "invalidLoadref": {
-                                        "value": {
-                                            "message": "Invalid Loading Reference Provided"
-                                        },
-                                        "summary": "Error message when requestor has attempted to retrieve a Annex VII document but has specified a loading reference which is not on record for the given organisation."
-                                    }
                                 }
                             }
                         }
@@ -999,14 +853,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response403"
-                                },
-                                "examples": {
-                                    "multiplePermissions": {
-                                        "value": {
-                                            "message": "Missing organizationId Query String"
-                                        },
-                                        "summary": "Error message when requestor has multiple permissions but has not specified which one they are acting on behalf of."
-                                    }
                                 }
                             }
                         }
@@ -1017,14 +863,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response404"
-                                },
-                                "examples": {
-                                    "notFound": {
-                                        "value": {
-                                            "message": "Document Not Found"
-                                        },
-                                        "summary": "Document not found for the loadplan as it doesn't exist."
-                                    }
                                 }
                             }
                         }
@@ -1159,14 +997,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/DocumentRetrieved"
-                                },
-                                "examples": {
-                                    "retrievedAnnexVII": {
-                                        "value": {
-                                            "document": "https://dev-traqa-application-weighbridgeticketoutputbuck-..."
-                                        },
-                                        "summary": "Successfully retrieved the Weighbridge Certificate for a loadplan."
-                                    }
                                 }
                             }
                         }
@@ -1177,20 +1007,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response400"
-                                },
-                                "examples": {
-                                    "multiplePermissions": {
-                                        "value": {
-                                            "message": "Missing organizationId query parameter"
-                                        },
-                                        "summary": "Error message when requestor has attempted to retrieve a Weighbridge Certificate document but has multiple permissions, making the specified loading reference ambiguous as to which organisation it belongs to."
-                                    },
-                                    "invalidLoadref": {
-                                        "value": {
-                                            "message": "Invalid Loading Reference Provided"
-                                        },
-                                        "summary": "Error message when requestor has attempted to retrieve a Weighbridge Certificate document but has specified a loading reference which is not on record for the given organisation."
-                                    }
                                 }
                             }
                         }
@@ -1201,14 +1017,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response403"
-                                },
-                                "examples": {
-                                    "multiplePermissions": {
-                                        "value": {
-                                            "message": "Missing organizationId Query String"
-                                        },
-                                        "summary": "Error message when requestor has multiple permissions but has not specified which one they are acting on behalf of."
-                                    }
                                 }
                             }
                         }
@@ -1219,14 +1027,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response404"
-                                },
-                                "examples": {
-                                    "notFound": {
-                                        "value": {
-                                            "message": "Document Not Found"
-                                        },
-                                        "summary": "Document not found for the loadplan as it doesn't exist."
-                                    }
                                 }
                             }
                         }
@@ -1361,14 +1161,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/DocumentRetrieved"
-                                },
-                                "examples": {
-                                    "retrievedAnnexVII": {
-                                        "value": {
-                                            "document": "https://dev-traqa-application-commercialinvoicebuck-..."
-                                        },
-                                        "summary": "Successfully retrieved the Commercial Invoice for a loadplan."
-                                    }
                                 }
                             }
                         }
@@ -1379,20 +1171,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response400"
-                                },
-                                "examples": {
-                                    "multiplePermissions": {
-                                        "value": {
-                                            "message": "Missing organizationId query parameter"
-                                        },
-                                        "summary": "Error message when requestor has attempted to retrieve a Commercial Invoice document but has multiple permissions, making the specified loading reference ambiguous as to which organisation it belongs to."
-                                    },
-                                    "invalidLoadref": {
-                                        "value": {
-                                            "message": "Invalid Loading Reference Provided"
-                                        },
-                                        "summary": "Error message when requestor has attempted to retrieve a Commercial Invoice document but has specified a loading reference which is not on record for the given organisation."
-                                    }
                                 }
                             }
                         }
@@ -1403,14 +1181,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response403"
-                                },
-                                "examples": {
-                                    "multiplePermissions": {
-                                        "value": {
-                                            "message": "Missing organizationId Query String"
-                                        },
-                                        "summary": "Error message when requestor has multiple permissions but has not specified which one they are acting on behalf of."
-                                    }
                                 }
                             }
                         }
@@ -1421,14 +1191,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/Response404"
-                                },
-                                "examples": {
-                                    "notFound": {
-                                        "value": {
-                                            "message": "Document Not Found"
-                                        },
-                                        "summary": "Document not found for the loadplan as it doesn't exist."
-                                    }
                                 }
                             }
                         }
@@ -1473,14 +1235,6 @@
                             "application/json": {
                                 "schema": {
                                     "$ref": "#/components/schemas/PhotosRetrieved"
-                                },
-                                "examples": {
-                                    "noPhotos": {
-                                        "value": {
-                                            "photos": []
-                                        },
-                                        "summary": "If the loading reference is unrecognised or there are no photos associated with the loadplan, then an empty list is returned."
-                                    }
                                 }
                             }
                         }
@@ -2454,18 +2208,6 @@
             "Buyer": {
                 "title": "Buyer",
                 "description": "Buyer/receiver of shipment. Overwrites the 'buyer' party shown on the commercial invoice",
-                "anyOf": [
-                    {
-                        "required": [
-                            "organizationId"
-                        ]
-                    },
-                    {
-                        "required": [
-                            "name"
-                        ]
-                    }
-                ],
                 "type": "object",
                 "properties": {
                     "organizationId": {
